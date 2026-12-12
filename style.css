@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "Tilda";
+    src: url("fonts/TildaSans-Regular.ttf");
+}
+body{
+    font-family: "Tilda";
+    margin: 0;
+    padding: 0;
+}
